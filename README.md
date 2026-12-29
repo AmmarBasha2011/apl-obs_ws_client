@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة obs_ws_client للغة APL
 
 مكتبة obswsc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `obswsc`.
